@@ -27,14 +27,28 @@
   {
     "@context": "https://schema.org",
     "@type": "Organization",
+    "@id": "https://teknologihjelpen.no/#organization",
     "name": "Teknologihjelpen",
     "url": "https://teknologihjelpen.no",
     "logo": "https://teknologihjelpen.no/bilder/logo/teknologihjelpen-logo-512.png",
     "email": "post@teknologihjelpen.no",
     "taxID": "829416042",
     "areaServed": "Bergen",
-    "founder": { "@type": "Person", "name": "Henrik", "sameAs": "https://www.linkedin.com/in/henvagdev/" },
-    "owns": { "@type": "SoftwareApplication", "name": "Tenant Access", "url": "https://tenantaccess.me" }
+    "sameAs": ["https://virksomhet.brreg.no/nb/oppslag/enheter/829416042"],
+    "founder": {
+      "@type": "Person",
+      "@id": "https://henvag.github.io/#person",
+      "name": "Henrik Rolland Vågseth",
+      "url": "https://henvag.github.io/",
+      "sameAs": ["https://github.com/Henvag", "https://www.linkedin.com/in/henvagdev/"]
+    },
+    "owns": {
+      "@type": "SoftwareApplication",
+      "@id": "https://tenantaccess.me/#software",
+      "name": "Tenant Access",
+      "url": "https://tenantaccess.me/",
+      "description": "Tenant Access (tenantaccess.me) er innlogging og tilgangsstyring for verktøy dere drifter selv, laget av Teknologihjelpen i Bergen."
+    }
   }
   </script>
 </head>
